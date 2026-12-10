@@ -1,11 +1,11 @@
 import Header from "./components/Header/Header";
 import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
-import MathResearch from "./components/MathResearch/MathResearch";
 import SNS from "./components/SNS/SNS";
 import SubSNS from "./components/SubSNS/SubSNS";
 import Booth from "./components/Booth/Booth";
 import Links from "./components/Links/Links";
+import MathResearch from "./components/MathResearch/MathResearch";
 import Game from "./components/Game/Game";
 import Puzzle from "./components/Puzzle/Puzzle";
 import RTA from "./components/RTA/RTA";
@@ -23,11 +23,11 @@ export default function App() {
       <main>
         <Hero />
         <About />
-        <MathResearch />
         <SNS />
         <SubSNS />
         <Booth />
         <Links />
+        <MathResearch />
         <Game />
         <Puzzle />
         <PlayingCards />

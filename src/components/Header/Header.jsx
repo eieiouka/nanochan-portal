@@ -75,16 +75,6 @@ export default function Header() {
         </a>
 
         <a
-          href="#math"
-          onClick={(e) => {
-            e.preventDefault();
-            scrollToSection("#math");
-          }}
-        >
-          Math
-        </a>
-        
-        <a
           onClick={(e) => {
             e.preventDefault();
             scrollToSection("#sns");
@@ -119,6 +109,16 @@ export default function Header() {
           }}
         >
           Links
+        </a>
+
+        <a
+          href="#math"
+          onClick={(e) => {
+            e.preventDefault();
+            scrollToSection("#math");
+          }}
+        >
+          Math
         </a>
 
         <a
