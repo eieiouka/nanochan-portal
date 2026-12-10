@@ -1,0 +1,123 @@
+.math-research {
+  padding: 64px 20px;
+  background: #101915;
+  color: #fff;
+}
+
+.math-research-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.math-research-label {
+  margin: 0 0 8px;
+  color: #aac9ba;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+}
+
+.math-research h2 {
+  margin: 0 0 28px;
+  color: #fff;
+  font-size: 2rem;
+}
+
+.math-research-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #476052;
+  border-radius: 20px;
+  background: #f8f6f1;
+  color: #1c2c27;
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.math-research-card:hover {
+  transform: translateY(-4px);
+  border-color: #a4cbb5;
+}
+
+.math-research-card:focus-visible {
+  outline: 3px solid #b6dec7;
+  outline-offset: 5px;
+}
+
+.math-research-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.math-research-content {
+  min-width: 0;
+  padding: 28px;
+  overflow-wrap: anywhere;
+}
+
+.math-research-kicker {
+  margin: 0 0 12px;
+  color: #456457;
+  font-size: 0.78rem;
+}
+
+.math-research-content h3 {
+  margin: 0 0 14px;
+  color: #1c2c27;
+  font-size: 1.55rem;
+  line-height: 1.55;
+}
+
+.math-research-subtitle {
+  margin: 0 0 12px;
+  color: #285443;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.math-research-description {
+  margin: 0;
+  color: #4c5b53;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.math-research-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  color: #214d3d;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .math-research {
+    padding: 44px 16px;
+  }
+
+  .math-research-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .math-research-content {
+    padding: 22px;
+  }
+
+  .math-research-content h3 {
+    font-size: 1.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .math-research-card {
+    transition: none;
+  }
+
+  .math-research-card:hover {
+    transform: none;
+  }
+}

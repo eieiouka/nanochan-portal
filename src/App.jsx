@@ -1,6 +1,7 @@
 import Header from "./components/Header/Header";
 import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
+import MathResearch from "./components/MathResearch/MathResearch";
 import SNS from "./components/SNS/SNS";
 import SubSNS from "./components/SubSNS/SubSNS";
 import Booth from "./components/Booth/Booth";
@@ -22,6 +23,7 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <MathResearch />
         <SNS />
         <SubSNS />
         <Booth />
