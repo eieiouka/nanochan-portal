@@ -24,10 +24,10 @@ export default function MathResearch() {
           />
           <div className="math-research-content">
             <p className="math-research-kicker">計画性のないナノカちゃんの研究公開</p>
-            <h3 id="math-research-card-title">124年来の未解決問題の証明</h3>
-            <p className="math-research-subtitle">正三角形と正方形の3分割不可能性〈鏡映あり〉</p>
+            <h3 id="math-research-card-title">デュードニーの裁ち合わせパズル｜124年来の研究課題</h3>
+            <p className="math-research-subtitle">正三角形から正方形への3分割不可能性〈鏡映あり〉の研究</p>
             <p className="math-research-description">
-              論文・解説・資料をまとめた研究サイトです。
+              1902年に提案されたデュードニーの裁ち合わせパズルについて、計画性のないナノカちゃんが公開した研究・論文をまとめたサイトです。
               証明の概要と原論文を読めます。
             </p>
             <span className="math-research-link">研究サイトを見る <span aria-hidden="true">↗</span></span>
