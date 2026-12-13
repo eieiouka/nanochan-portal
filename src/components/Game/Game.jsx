@@ -34,7 +34,7 @@ export default function Game() {
           <img className="game-pokemon-screenshot" src="/images/game-pokemon-battle.webp" alt="夏目アンアンと城ヶ崎ノアの対戦画面" loading="lazy" />
           <div className="game-content">
             <h3>まのさばポケモン</h3>
-            <p>13人の魔法少女でパーティを組んでバトル！ 技や持ち物を工夫して、CPU戦やオンライン対戦を楽しみなさい。</p>
+            <p>13人の魔法少女でパーティを組んで、ポケモンバトルをしましょう。CPU戦も対人戦もあるわよ。</p>
           </div>
         </a>
 
